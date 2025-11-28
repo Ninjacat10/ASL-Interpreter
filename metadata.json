@@ -1,0 +1,7 @@
+{
+  "name": "ASL Interpret",
+  "description": "Real-time American Sign Language interpreter using Computer Vision and Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

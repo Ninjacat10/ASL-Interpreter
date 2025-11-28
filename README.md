@@ -21,3 +21,19 @@ Output (The "Voice"):
  Once the model identifies the letter, the app executes two actions:
   Visual: It prints the letter as text on the screen.
   Auditory: It utilizes a Text-to-Speech engine to speak the letter out loud, facilitating natural, two-way conversation.
+
+---
+
+## ⚠️ Security / API Keys
+
+This project connects to an external Gemini / Gen AI service. Do NOT expose your API keys in client-side code or commit them to the repository. Keep secrets server-side (or in environment variables accessible only to the server), and use a small server-side proxy / endpoint for any model calls that require a key.
+
+For local development you can use environment variables, and keep them out of source control by adding them to `.env` and ensuring `.env` is ignored by Git.
+
+Example (server-side):
+
+1. Store your API key in an env var or secure secret store.
+2. Create a server endpoint that calls Gemini using the key.
+3. The client (browser) calls your endpoint without the key.
+
+This keeps keys safe and prevents exposure in production builds or public repos.
